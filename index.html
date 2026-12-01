@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ROASTA - قهوة وعصير</title>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">caffe nanis<span>.</span></div>
+  <nav>
+    <a href="#menu">المنيو</a>
+    <a href="#about">من نحن</a>
+    <a href="#contact">تواصل</a>
+  </nav>
+  <a href="https://wa.me/212606991508" class="btn btn-small">اطلب الآن</a>
+</header>
+
+<section class="hero">
+  <div class="hero-text">
+    <h1>قهوة <em>تصحصحك</em> وعصير <em>ينعشك</em></h1>
+    <p>في ROASTA نحضر كل كوب بحب، من حبوب مختارة وفواكه طازجة يومياً. جرب الفرق.</p>
+    <a href="#menu" class="btn btn-light">شوف المنيو</a>
+    <a href="#about" class="btn btn-outline">قصتنا</a>
+  </div>
+</section>
+
+<section class="menu" id="menu">
+  <h2>منيو ROASTA</h2>
+  <p class="sub">اختار مزاجك، والباقي علينا</p>
+
+  <div class="tabs">
+    <div class="tab active" onclick="filterMenu('all', event)">الكل</div>
+    <div class="tab" onclick="filterMenu('coffee', event)">قهوة</div>
+    <div class="tab" onclick="filterMenu('juice', event)">عصير طبيعي</div>
+  </div>
+
+  <div class="grid" id="grid">
+    <div class="card" data-cat="coffee">
+      <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=600">
+      <h3>لاتيه بارد <span>28 MAD</span></h3>
+      <p>اسبريسو مع حليب بارد وفوم ناعم</p>
+      <button class="order">أضف للسلة</button>
+    </div>
+    <div class="card" data-cat="coffee">
+      <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?q=80&w=600">
+      <h3>أمريكانو <span>22 MAD</span></h3>
+      <p>قهوة سوداء مركزة بطعم قوي</p>
+      <button class="order">أضف للسلة</button>
+    </div>
+    <div class="card" data-cat="coffee">
+      <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?q=80&w=600">
+      <h3>موكا شوكولاتة <span>32 MAD</span></h3>
+      <p>اسبريسو مع شوكولاتة بلجيكية</p>
+      <button class="order">أضف للسلة</button>
+    </div>
+    <div class="card" data-cat="juice">
+      <img src="https://images.unsplash.com/photo-1621506289937-a8e4df240d0b?q=80&w=600">
+      <h3>عصير مانجو فريش <span>25 MAD</span></h3>
+      <p>مانجو طبيعي 100% بدون سكر</p>
+      <button class="order">أضف للسلة</button>
+    </div>
+    <div class="card" data-cat="juice">
+      <img src="https://images.unsplash.com/photo-1544148103-077216d52a01?q=80&w=600">
+      <h3>ديتوكس أخضر <span>30 MAD</span></h3>
+      <p>تفاح، كيوي، خيار، ونعناع</p>
+      <button class="order">أضف للسلة</button>
+    </div>
+    <div class="card" data-cat="juice">
+      <img src="https://images.unsplash.com/photo-1523677011781-c91d1bbe2f9e?q=80&w=600">
+      <h3>فراولة و موز <span>27 MAD</span></h3>
+      <p>ميكس منعش يبرد القلب</p>
+      <button class="order">أضف للسلة</button>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="about">
+  <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?q=80&w=700">
+  <div class="about-text">
+    <h2>لسنا مجرد كافيه</h2>
+    <p>بدأنا في طنجة بحلم بسيط: كوب قهوة يخلي يومك أحلى. اليوم ROASTA هو مكان يجتمع فيه عشاق القهوة المختصة والعصير الطبيعي.</p>
+    <div class="stats">
+      <div><b>+500</b><br>زبون يومياً</div>
+      <div><b>100%</b><br>طبيعي</div>
+      <div><b>4.9</b><br>تقييم</div>
+    </div>
+  </div>
+</section>
+
+<div class="footer" id="contact">
+  <div><div class="logo white">ROASTA <span>.</span></div><p class="footer-desc">قهوة مختصة وعصير طبيعي في قلب طنجة.<br>نفتح يومياً من 8 صباحاً لـ 11 ليلاً.</p></div>
+  <div><b>تواصل معنا</b><br><br>خنيفرة، شارع زرقطوني<br>0606991508<br>hello@roasta.ma</div>
+  <div><b>تابعنا</b><br><br>Instagram<br>TikTok<br>WhatsApp</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
